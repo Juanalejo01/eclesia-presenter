@@ -6,11 +6,11 @@
 
 **Proyección bíblica y de alabanza para tu iglesia — simple, elegante y en español.**
 
-[![Versión](https://img.shields.io/github/v/release/Juanalejo01/eclesia-presenter?style=for-the-badge&label=VERSI%C3%93N&labelColor=14100d&color=a85f33)](https://github.com/Juanalejo01/eclesia-presenter/releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/Juanalejo01/eclesia-presenter/total?style=for-the-badge&label=DESCARGAS&labelColor=14100d&color=db9f75)](https://github.com/Juanalejo01/eclesia-presenter/releases)
-[![Plataformas](https://img.shields.io/badge/WINDOWS%20%C2%B7%20MACOS%20%C2%B7%20ANDROID-14100d?style=for-the-badge&labelColor=14100d&color=261e1a)](#-descargas)
+[![Versión](https://img.shields.io/github/v/release/Juanalejo01/eclesia-presenter?style=for-the-badge&label=VERSI%C3%93N&labelColor=14151a&color=2447e6)](https://github.com/Juanalejo01/eclesia-presenter/releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/Juanalejo01/eclesia-presenter/total?style=for-the-badge&label=DESCARGAS&labelColor=14151a&color=2447e6)](https://github.com/Juanalejo01/eclesia-presenter/releases)
+[![Plataformas](https://img.shields.io/badge/WINDOWS%20%C2%B7%20MACOS%20%C2%B7%20ANDROID-14151a?style=for-the-badge&labelColor=14151a&color=14151a)](#-descargas)
 
-[![Descargar](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DESCARGAR%20%C3%9ALTIMA%20VERSI%C3%93N-a85f33?style=for-the-badge)](https://github.com/Juanalejo01/eclesia-presenter/releases/latest)
+[![Descargar](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DESCARGAR%20%C3%9ALTIMA%20VERSI%C3%93N-2447e6?style=for-the-badge)](https://github.com/Juanalejo01/eclesia-presenter/releases/latest)
 
 <br>
 
@@ -43,9 +43,9 @@ EclesiaPresenter es un software de presentación pensado **desde cero para igles
 
 <div align="center">
 
-<img src="assets/projection-panel.png" width="780" alt="Panel de proyección con vista previa y salida EN VIVO">
+<img src="assets/projection-panel.png" width="780" alt="Panel de Biblia con la salida EN VIVO">
 
-*Panel de proyección: vista previa, control **EN VIVO** y diapositivas siempre a mano.*
+*Panel de Biblia, con lo que está **EN VIVO** siempre a la vista.*
 
 <br>
 
@@ -53,9 +53,9 @@ EclesiaPresenter es un software de presentación pensado **desde cero para igles
 |:---:|:---:|
 | **Editor de canciones** con secciones y etiquetas | **Cuenta regresiva** para antes del servicio |
 
-| <img src="assets/settings-fondos.png" width="380" alt="Fondos personalizables"> | <img src="assets/hero.png" width="380" alt="Resultado proyectado"> |
+| <img src="assets/estudio.png" width="380" alt="Estudio de diseño"> | <img src="assets/hero.png" width="380" alt="Resultado proyectado"> |
 |:---:|:---:|
-| **Fondos personalizables** por tipo de contenido | **Resultado final** que ve tu congregación |
+| **Estudio de diseño** para anuncios y fondos | **Resultado final** que ve tu congregación |
 
 </div>
 
